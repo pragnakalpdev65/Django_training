@@ -3,5 +3,5 @@ li a {
 }
 
 body {
-    background: white url("images/backgroundimage.png") no-repeat;
+    background: white url("polls/static/polls/image/backgroundimage.png") no-repeat;
 }
